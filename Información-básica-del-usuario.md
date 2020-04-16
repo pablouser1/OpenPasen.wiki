@@ -46,3 +46,70 @@ Ahora iré explicando qué es cada valor:
 * X_CENTRO: INT, exclusiva de cada centro educativo, con ella consigues información referente al centro.
 
 * X_ETAPA: INT. Uso desconocido.
+
+***
+Otra request bastante importante es la getConvocatorias, con esto podremos conseguir información posteriormente del usuario dependiendo de la evaluación (notas, actividades evaluables...)
+
+* Subdirectorio: /getConvocatorias
+* Tipo de request: POST
+* Content Type: application/x-www-form-urlencoded
+* Body/query: X_MATRICULA=**INT**
+
+Obtendremos la siguiente respuesta: (Nota: BOOL = Y o N)
+```json
+{
+  "ESTADO": {
+    "CODIGO": "C"
+  },
+  "RESULTADO": [
+    {
+      "X_CONVCENTRO": INT,
+      "D_CONVOCATORIA": "1º Evaluación",
+      "F_FECINICON": "FECHA",
+      "F_FECFINCON": "FECHA",
+      "FINAL": "BOOL",
+      "L_ACTIVA": "BOOL"
+    },
+    {
+      "X_CONVCENTRO": INT,
+      "D_CONVOCATORIA": "2º Evaluación",
+      "F_FECINICON": "FECHA",
+      "F_FECFINCON": "FECHA",
+      "FINAL": "BOOL",
+      "L_ACTIVA": "BOOL"
+    },
+    {
+      "X_CONVCENTRO": INT,
+      "D_CONVOCATORIA": "3º Evaluación",
+      "F_FECINICON": "16\/04\/2020",
+      "F_FECFINCON": "30\/06\/2020",
+      "FINAL": "BOOL",
+      "L_ACTIVA": "BOOL"
+    },
+    {
+      "X_CONVCENTRO": INT,
+      "D_CONVOCATORIA": "Ordinaria",
+      "F_FECINICON": "FECHA,
+      "F_FECFINCON": "FECHA",
+      "FINAL": "S",
+      "L_ACTIVA": "BOOL"
+    },
+    {
+      "X_CONVCENTRO": INT,
+      "D_CONVOCATORIA": "Extraordinaria",
+      "F_FECINICON": "FECHA",
+      "F_FECFINCON": "FECHA",
+      "FINAL": "S",
+      "L_ACTIVA": "BOOL"
+    }
+  ]
+}
+```
+* X_CONVCENTRO: El valor que estamos buscando, depende de cada evaluación.
+* D_CONVOCATORIA: Convocatoria
+* F_FECINICON: Inicio de la evaluación
+* F_FECFINCON: Final de la evaluación
+* FINAL: Comprueba si es la evaluación final
+* L_ACTIVA: Boolean, comprueba si esa es la evaluación actual.
+
+***
