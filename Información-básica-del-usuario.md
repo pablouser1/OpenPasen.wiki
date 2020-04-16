@@ -63,7 +63,7 @@ Obtendremos la siguiente respuesta: (Nota: BOOL = Y o N)
   },
   "RESULTADO": [
     {
-      "X_CONVCENTRO": INT,
+      "X_CONVCENTRO": "INT",
       "D_CONVOCATORIA": "1º Evaluación",
       "F_FECINICON": "FECHA",
       "F_FECFINCON": "FECHA",
@@ -71,7 +71,7 @@ Obtendremos la siguiente respuesta: (Nota: BOOL = Y o N)
       "L_ACTIVA": "BOOL"
     },
     {
-      "X_CONVCENTRO": INT,
+      "X_CONVCENTRO": "INT",
       "D_CONVOCATORIA": "2º Evaluación",
       "F_FECINICON": "FECHA",
       "F_FECFINCON": "FECHA",
@@ -79,7 +79,7 @@ Obtendremos la siguiente respuesta: (Nota: BOOL = Y o N)
       "L_ACTIVA": "BOOL"
     },
     {
-      "X_CONVCENTRO": INT,
+      "X_CONVCENTRO": "INT",
       "D_CONVOCATORIA": "3º Evaluación",
       "F_FECINICON": "16\/04\/2020",
       "F_FECFINCON": "30\/06\/2020",
@@ -87,15 +87,15 @@ Obtendremos la siguiente respuesta: (Nota: BOOL = Y o N)
       "L_ACTIVA": "BOOL"
     },
     {
-      "X_CONVCENTRO": INT,
+      "X_CONVCENTRO": "INT",
       "D_CONVOCATORIA": "Ordinaria",
-      "F_FECINICON": "FECHA,
+      "F_FECINICON": "FECHA",
       "F_FECFINCON": "FECHA",
       "FINAL": "S",
       "L_ACTIVA": "BOOL"
     },
     {
-      "X_CONVCENTRO": INT,
+      "X_CONVCENTRO": "INT",
       "D_CONVOCATORIA": "Extraordinaria",
       "F_FECINICON": "FECHA",
       "F_FECFINCON": "FECHA",
